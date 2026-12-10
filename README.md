@@ -28,11 +28,11 @@ If you want to see the toolbox doing real work, [sdk-toolbox-resend](https://git
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Laravel Go&#39;s validation errors, as problem details](https://www.juststeveking.com/articles/laravel-go-validation-errors-as-problem-details/)
+- [Why I Joined SerpApi](https://www.juststeveking.com/articles/why-i-joined-serpapi/)
 - [Laravel Rate Limiting Guide](https://www.juststeveking.com/articles/laravel-rate-limiting-guide/)
 - [Your API Key Is in Your Stack Trace](https://www.juststeveking.com/articles/your-api-key-is-in-your-stack-trace/)
 - [Rebuilding Resend&#39;s PHP SDK](https://www.juststeveking.com/articles/rebuilding-resends-php-sdk/)
-- [To Boldly GET: I Built a Starship Out of Status Codes](https://www.juststeveking.com/articles/to-boldly-get/)
-- [Setting Up A Laptop That Isn&#39;t Mine](https://www.juststeveking.com/articles/setting-up-a-laptop-that-isnt-mine/)
 <!-- BLOG-POST-LIST:END -->
 
 More on [juststeveking.com](https://www.juststeveking.com/articles/), and on [YouTube](https://www.youtube.com/@JustSteveKing).
