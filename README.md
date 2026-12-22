@@ -28,11 +28,11 @@ If you want to see the toolbox doing real work, [sdk-toolbox-resend](https://git
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Rules for SDKs You Can Cite in a Code Review](https://www.juststeveking.com/articles/rules-for-sdks-you-can-cite-in-a-code-review/)
 - [2026 in Review](https://www.juststeveking.com/articles/2026-year-in-review/)
 - [Laravel Go&#39;s validation errors, as problem details](https://www.juststeveking.com/articles/laravel-go-validation-errors-as-problem-details/)
 - [Why I Joined SerpApi](https://www.juststeveking.com/articles/why-i-joined-serpapi/)
 - [Laravel Rate Limiting Guide](https://www.juststeveking.com/articles/laravel-rate-limiting-guide/)
-- [Your API Key Is in Your Stack Trace](https://www.juststeveking.com/articles/your-api-key-is-in-your-stack-trace/)
 <!-- BLOG-POST-LIST:END -->
 
 More on [juststeveking.com](https://www.juststeveking.com/articles/), and on [YouTube](https://www.youtube.com/@JustSteveKing).
